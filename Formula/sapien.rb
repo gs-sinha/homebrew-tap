@@ -7,26 +7,26 @@ class Sapien < Formula
   # Keep the explicit version: without it Homebrew scans "64" out of the
   # arm64 archive name on Linux (Cellar/sapien/64). brew audit calls it
   # redundant; it is not.
-  version "1.5.0"
+  version "1.5.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.0/sapien_1.5.0_darwin_arm64.tar.gz"
-      sha256 "cac5f25b2f4ccfa634739eaeb4d2bc49f98f689ac68756d81caa7a0730be5770"
+      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.1/sapien_1.5.1_darwin_arm64.tar.gz"
+      sha256 "696ca9c562bc090e7326e2b15d8daee0eb2eaa940502124aa749c5a9950a23d2"
     else
-      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.0/sapien_1.5.0_darwin_amd64.tar.gz"
-      sha256 "5b81a98c9cf28ce620f7ca816019c952391c1ba5cc16302d0fcdf957af9b44f0"
+      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.1/sapien_1.5.1_darwin_amd64.tar.gz"
+      sha256 "4fdf3575e52e315f745de4847f8071f83168303a999f94b92219290946d54d8e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.0/sapien_1.5.0_linux_arm64.tar.gz"
-      sha256 "ed94dda014a0f171a8175912b3bce2b68bce094bdb373c17b8af4ac38139bd0e"
+      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.1/sapien_1.5.1_linux_arm64.tar.gz"
+      sha256 "eb12353936519fe6a3cae9253640c482ec4d4eaebb81d7fe7339f36320db8bf7"
     else
-      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.0/sapien_1.5.0_linux_amd64.tar.gz"
-      sha256 "9c82e562e74c51596bf928bf160d71c6be8fbd56be165102faa062f2681ce5de"
+      url "https://github.com/gs-sinha/sapien/releases/download/v1.5.1/sapien_1.5.1_linux_amd64.tar.gz"
+      sha256 "1ae6680bee818eed6a7e26ae9e5c4fddea89c73478688ce69d767b465a6dc771"
     end
   end
 
